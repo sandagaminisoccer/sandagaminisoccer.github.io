@@ -1,1 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.sandagaminisoccer.twa",
+        "sha256_cert_fingerprints": ["72:97:28:1D:17:E4:8D:2B:3F:A3:AE:AC:A4:F1:28:6C:8F:1D:50:19:BA:D7:61:B0:F1:5C:22:33:9A:2C:90:40"]
+      }
+    }]
 
